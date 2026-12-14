@@ -1,6 +1,4 @@
-package ejercicio01;
-
-import com.sun.security.jgss.GSSUtil;
+package ejercicio03;
 
 public class Bicicleta {
     private final String propietario;

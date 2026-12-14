@@ -1,27 +1,27 @@
 package ejercicio01;
 
+import java.time.LocalDate;
+
 public class Inicio {
     public static void main(String[] args) {
-        Bicicleta miBici = new Bicicleta("Ana");
-        Bicicleta tuBici = new Bicicleta("Elena");
+        Persona cuello = new Persona("Juan Antonio",
+                        LocalDate.of(1979,11,8),
+                        TipoSexo.MASCULINO);
 
-        //Pedaleo 2 veces con miBici y cambio a piñon2
-        miBici.pedalear();
-        miBici.pedalear();
-        miBici.cambiarPinon(2);
+        cuello.setDni("48481122xxx");
+        cuello.setDni("48481111H");
+        cuello.imprimir();
 
-        miBici.mostrarVelocidad();
+        System.out.println("=================");
+        LocalDate fecha = LocalDate.of(3000,1,1);
+        Persona persona2 = new Persona("Rodolfe", fecha, TipoSexo.OTRO);
+        persona2.imprimir();
 
-        //Pedaleo 3 veces con tuBici y cambio a piñon6
-        tuBici.pedalear();tuBici.pedalear();tuBici.pedalear();
-        tuBici.cambiarPinon(6);
-        //tuBici.cambiarPinon(5);
-
-        tuBici.mostrarVelocidad();
 
 
 
 
 
     }
+
 }

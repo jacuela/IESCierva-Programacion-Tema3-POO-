@@ -93,7 +93,7 @@ Fíjate en que el constructor recibe **tres** parámetros:
 Con este constructor, crear una persona se hace así:
 
 ```java
-Persona p = new Persona("Lucía", LocalDate.of(2008, 3, 15), Sexo.FEMENINO);
+Persona p = new Persona("Lucía", LocalDate.of(2008, 3, 15), TipoSexo.FEMENINO);
 
 //Cuando tengas el DNI, harás:
 p.setDni("12345678Z");   // el DNI se asigna después (verás los setters en el paso 4)
