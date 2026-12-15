@@ -61,7 +61,11 @@ Crear una clase para manejar libros. Un libro tiene isbn, título, autor y año.
 
 El ISBN tendra el formato de LLDDD (siendo L una letra y D un dígito).
 
-Implementar además de los correspondientes métodos get y set, un método llamado _citaBibliografica_ que **te devuelva** la cita bibliográfica del libro con el formato `Apellido, N. (Año). Título del libro. (ISBN).` o `Apellido, N. (Año). Título del libro. (sin isbn).` en caso de no tener el isbn. 
+**Metodos**
+- Implementar getters and setters. Si no tiene ISBN, te devolverá la frase `*** TITULO no tiene ISBN ***`. 
+- Un método llamado `citaBibliografica` que **te devuelva** la cita bibliográfica del libro con el formato `Apellido, N. (Año). Título del libro. (ISBN).` o `Apellido, N. (Año). Título del libro. (sin isbn).` en caso de no tener el isbn. 
+
+También, un método para comprobar que un ISBN tiene el formato correcto. Puedes llamarlo `checkISBN`
 
 ### PROGRAMA PRINCIPAL
 
@@ -74,6 +78,7 @@ Crear los siguientes tres libros:
 Luego:
 - Añadir el ISBN FW002 al primer libro
 - Mostrar la cita bibliográfica de los tres libros.
+- Obtener el ISBN de `libro3`
 - Añade la línea `libro1 = libro2`.
 - De nuevo, mostrar la cita bibliográfica de los tres libros. ¿qué consecuencias tiene la instrucción anterior?
 
