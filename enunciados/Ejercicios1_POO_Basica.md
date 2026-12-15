@@ -56,3 +56,52 @@ En el programa principal:
 Haz que la bici tenga un propietario. Este se inicializa en el constructor y no puede cambiar. Al mostrar la velocidad de la bici, se muestra el propietario.
 
 
+## Ejercicio04 - Clase Libro
+Crear una clase para manejar libros. Un libro tiene isbn, título, autor y año. A la hora de crear un libro, lo podemos hacer de dos formas: indicando [título, autor, año] o indicando [ISBN, título, autor, año].
+
+El ISBN tendra el formato de LLDDD (siendo L una letra y D un dígito).
+
+Implementar además de los correspondientes métodos get y set, un método llamado _citaBibliografica_ que **te devuelva** la cita bibliográfica del libro con el formato `Apellido, N. (Año). Título del libro. (ISBN).` o `Apellido, N. (Año). Título del libro. (sin isbn).` en caso de no tener el isbn. 
+
+### PROGRAMA PRINCIPAL
+
+**Parte1**
+Crear los siguientes tres libros:
+- libro1 --> El hobbit, de John Ronald Reuel Tolkien, del año 1937. Sin ISBN.
+- libro2 --> Moby Dick, de Herman Melvill, del año 1851. El isbn es LX123
+- libro3 --> Momo, de Michael Ende, del año 1973. Sin ISBN
+
+Luego:
+- Añadir el ISBN FW002 al primer libro
+- Mostrar la cita bibliográfica de los tres libros.
+- Añade la línea `libro1 = libro2`.
+- De nuevo, mostrar la cita bibliográfica de los tres libros. ¿qué consecuencias tiene la instrucción anterior?
+
+**Parte2**
+- Define un array para guardar libros. PROBLEMA: ¿de qué tamaño?. Vale, ponle tamaño 10.
+- Crea los tres libros anteriores y mételos en el array.
+- Recorre el array e imprime la cita bibliográfica de ellos.
+- Muestra el título de los libros que empiecen por la letra 'M'.
+
+**Parte3**
+Mismo que la parte2, pero usando la clase `ArrayList`.
+
+
+## Ejercicio05 - Clase Casa
+Crear la clase Casa para guardar datos sobre casas de una inmobiliaria. Las casas tienen un propietario, pueden ser de una y dos plantas y tienen un precio de venta. Todos los datos se deben conocer al crear una nueva casa.
+
+![ejer05.png](img/ejer05.png)
+
+Definir un método privado que calcule la superficie total, sumando los metros de las dos plantas.
+
+El método público imprimirDatos( ) mostrará los datos de la casa (propietario, superficie total y precio).  Usar el método privado para obtener la superficie total.
+
+### PROGRAMA PRINCIPAL
+Crear el menú siguiente y probar sus opciones. Usa un ArrayList para guardar las casas.
+
+![ejercicio05_2.png](img/ejercicio05_2.png)
+
+Crear las siguientes tres casas:
+- CASA1 - Juan - 100m - 50m - 250.000€
+- CASA2 - Pedro - 120m - 150.000€
+- CASA3 - Alicia - 70m - 70m - 200.000€
